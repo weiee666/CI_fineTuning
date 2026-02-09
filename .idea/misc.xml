@@ -3,5 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="Remote Python 3.12.3 (sftp://root@connect.westc.gpuhub.com:18668/root/.virtualenvs/CI_fineTuning/bin/python)" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="Remote Python 3.12.3 (sftp://root@connect.westc.gpuhub.com:18668/root/.virtualenvs/CI_fineTuning/bin/python)" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 (CI_fineTuning)" project-jdk-type="Python SDK" />
 </project>
